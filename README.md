@@ -14,7 +14,6 @@ WordPress, Elementor, WooCommerce, HTML, CSS, JavaScript, Bootstrap, React, Figm
 | Gennecs | Pharmaceutical group website | https://gennecs.com |
 | Wessam Architects | Architecture studio website | https://wessamarchitects.com |
 | Flavorté | Branding agency website | https://flavorte.com |
-| El Aty Group Development | Real estate website, English and Arabic | https://agd-development.com |
 | Bryto Store | Online toy store (WooCommerce) | https://brytostore.com |
 | Al Maha BookStore | Online book store (WooCommerce) | https://almahabookstore.com |
 
